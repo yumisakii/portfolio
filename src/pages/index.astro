@@ -78,6 +78,94 @@ import ProjectCard from '../components/ProjectCard.astro';
       </div>
     </section>
 
+    <!-- Expérience Professionnelle -->
+    <section class="mb-32">
+      <h2 class="text-lg font-bold mb-8 flex items-center gap-3 uppercase tracking-widest text-white border-b border-neutral-800 pb-4">
+        <span class="text-[#FCEE0A]">EXP.LOG</span> // Terrain
+      </h2>
+
+      <div class="space-y-6">
+        <!-- Loulou Academy -->
+        <div class="bg-neutral-900/80 p-6 md:p-8 border border-neutral-800 hover:border-[#00f0ff] transition-colors relative group">
+          <div class="flex flex-col md:flex-row md:justify-between md:items-start gap-2 mb-6">
+            <div>
+              <div class="flex items-center gap-2 mb-1">
+                <span class="w-2 h-2 bg-[#00f0ff] animate-pulse"></span>
+                <span class="text-xs font-bold uppercase tracking-widest text-[#00f0ff]">STAGE PRODUCTION (6 MOIS) // EN COURS</span>
+              </div>
+              <h3 class="text-xl md:text-2xl font-black text-white uppercase tracking-wide">
+                Développeur Gameplay & Outils — Loulou Academy
+              </h3>
+            </div>
+            <span class="text-xs font-mono text-neutral-300 bg-neutral-950 border border-neutral-800 px-3 py-1.5 w-fit whitespace-nowrap">
+              AOÛT 2026 - FÉV. 2027
+            </span>
+          </div>
+
+          <p class="text-neutral-400 text-sm leading-relaxed font-sans mb-6">
+            Développement en production d'une application mobile éducative bilingue (FR/EN) sous Unity pour enfants de la maternelle au CM2. Pilotage complet des fonctionnalités en binôme avec <span class="text-white font-semibold">Claude Code</span> (spécifications, architecture C#, revue et itérations rapides avec le Product Owner).
+          </p>
+
+          <!-- Grille des 4 piliers techniques -->
+          <div class="grid md:grid-cols-2 gap-4 mb-6">
+            <div class="bg-neutral-950/80 p-4 border border-neutral-800/80">
+              <div class="text-xs font-bold text-[#FCEE0A] uppercase tracking-wider mb-1.5">01 // Gameplay & Mini-Jeux (Unity)</div>
+              <p class="text-neutral-400 text-xs leading-relaxed font-sans">
+                Création de 7 mini-jeux (<em>Gold Panner</em> avec masques dynamiques, <em>Letter Tracing</em>, <em>Trip Around the World</em>, modes arcade adaptatifs) et d'un mode <em>BossExam</em> en chargement de scène additif.
+              </p>
+            </div>
+
+            <div class="bg-neutral-950/80 p-4 border border-neutral-800/80">
+              <div class="text-xs font-bold text-[#FCEE0A] uppercase tracking-wider mb-1.5">02 // Pipeline & Outils Python</div>
+              <p class="text-neutral-400 text-xs leading-relaxed font-sans">
+                Conception d'un <em>Level Builder</em> en 4 étapes (déduction de difficulté, linter de règles, génération de centaines de niveaux Unity), simulateur d'IA adaptative et outil de suivi des voix.
+              </p>
+            </div>
+
+            <div class="bg-neutral-950/80 p-4 border border-neutral-800/80">
+              <div class="text-xs font-bold text-[#FCEE0A] uppercase tracking-wider mb-1.5">03 // Architecture Data-Driven</div>
+              <p class="text-neutral-400 text-xs leading-relaxed font-sans">
+                Structuration d'un référentiel de 181 compétences scolaires officielles (FR/EN) via <code>ScriptableObjects</code> (<code>SkillDefinition_SO</code>) et développement d'une fenêtre d'éditeur Unity dédiée.
+              </p>
+            </div>
+
+            <div class="bg-neutral-950/80 p-4 border border-neutral-800/80">
+              <div class="text-xs font-bold text-[#FCEE0A] uppercase tracking-wider mb-1.5">04 // App Core & UX Mobile</div>
+              <p class="text-neutral-400 text-xs leading-relaxed font-sans">
+                Refonte responsive de l'Espace Parent (suivi hebdomadaire, multi-profils), carte d'aventure thématique, gestion du temps d'écran parental, calibrage initial et quiz de positionnement.
+              </p>
+            </div>
+          </div>
+
+          <!-- Stack utilisée -->
+          <div class="flex flex-wrap gap-2 text-[10px] font-mono text-[#00f0ff] uppercase font-bold">
+            <span class="bg-[#00f0ff]/10 border border-[#00f0ff]/30 px-2 py-1">Unity / C#</span>
+            <span class="bg-[#00f0ff]/10 border border-[#00f0ff]/30 px-2 py-1">Python Pipelines</span>
+            <span class="bg-[#00f0ff]/10 border border-[#00f0ff]/30 px-2 py-1">ScriptableObjects</span>
+            <span class="bg-[#00f0ff]/10 border border-[#00f0ff]/30 px-2 py-1">Custom Editor Tools</span>
+            <span class="bg-[#00f0ff]/10 border border-[#00f0ff]/30 px-2 py-1">DOTween & Localization</span>
+            <span class="bg-[#00f0ff]/10 border border-[#00f0ff]/30 px-2 py-1">Claude Code Workflow</span>
+          </div>
+        </div>
+
+        <!-- G.Studio -->
+        <div class="bg-neutral-900/50 p-6 border border-neutral-800 hover:border-neutral-700 transition-colors">
+          <div class="flex flex-col md:flex-row md:justify-between md:items-center gap-2 mb-3">
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-neutral-500 block mb-1">STAGE STUDIO (4 MOIS)</span>
+              <h3 class="text-lg font-bold text-white uppercase tracking-wide">Développeur Gameplay Unity — G.Studio</h3>
+            </div>
+            <span class="text-xs font-mono text-neutral-400 bg-neutral-950 border border-neutral-800 px-3 py-1 w-fit whitespace-nowrap">
+              MAI 2025 - AOÛT 2025
+            </span>
+          </div>
+          <p class="text-neutral-400 text-sm leading-relaxed font-sans">
+            Développement d'un prototype de RPG sous Unity axé sur les systèmes de gameplay, l'IA et les mécaniques d'inventaire. Architecture modulaire et intégration UI évolutive.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <!-- Section Projets -->
     <section class="mb-24">
       <h2 class="text-lg font-bold mb-8 flex items-center gap-3 uppercase tracking-widest text-white border-b border-neutral-800 pb-4">
